@@ -20,3 +20,12 @@
   border-color: transparent;
   background-color: var(--font-color-btn);
 }
+
+@media (max-width: 576px) {
+  .regularButtonClass,
+  .regularButtonClass:hover {
+    width: 100%;
+    max-width: 15em;
+    margin: 1.2em auto;
+  }
+}

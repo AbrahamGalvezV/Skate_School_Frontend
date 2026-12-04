@@ -17,3 +17,16 @@
   color: var(--font-color);
   border: 1px solid var(--font-color);
 }
+
+@media (max-width: 576px) {
+  .info__btns {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .info__btns .regularButtonClass,
+  .info__btns .regularButtonClass:hover {
+    width: 9em;
+    margin: 0 0 20px;
+  }
+}

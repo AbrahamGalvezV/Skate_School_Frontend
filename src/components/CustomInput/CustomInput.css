@@ -21,3 +21,11 @@
     border-width: 0.2em;
     border-color: red;
 }
+
+@media (max-width: 576px) {
+    .input-design {
+        width: 100%;
+        max-width: 20em;
+        margin: 0.75em 0;
+    }
+}

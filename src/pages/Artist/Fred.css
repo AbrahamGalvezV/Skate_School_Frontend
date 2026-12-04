@@ -1,3 +1,10 @@
 .services__text {
     width: 500px;
 }
+
+@media (max-width: 576px) {
+    .services__text {
+        width: 100%;
+        max-width: 500px;
+    }
+}

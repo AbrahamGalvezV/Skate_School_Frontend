@@ -49,11 +49,13 @@ function Header() {
 
   return (
     <>
-      <Navbar data-bs-theme="dark" className="header backgroundColor">
+      <Navbar data-bs-theme="dark" expand="md" collapseOnSelect className="header backgroundColor">
         <Container>
           <Navbar.Brand href="home" className="fontColor">
             <div className="fontColor" >PURO SKATE</div>
           </Navbar.Brand>
+          <Navbar.Toggle aria-controls="header-nav" />
+          <Navbar.Collapse id="header-nav" className="justify-content-end">
           <Nav>
             <Nav.Link
               href="/home"
@@ -89,6 +91,7 @@ function Header() {
               </>
             )}
           </Nav>
+          </Navbar.Collapse>
         </Container>
       </Navbar>
     </>

@@ -65,3 +65,51 @@
 .editButton {
   margin-bottom: 80px;
 }
+
+@media (max-width: 1024px) {
+  .editText {
+    margin-bottom: 30px;
+  }
+
+  .editButton {
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 576px) {
+  .custom-file-input {
+    display: block;
+  }
+
+  .image-grid {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .thumbnail {
+    width: 30%;
+    max-width: 100px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .color-radio {
+    margin: 0 4px 8px;
+  }
+
+  .color-preview {
+    width: 40px;
+    height: 40px;
+  }
+
+  .editText {
+    margin-bottom: 20px;
+  }
+
+  .editButton {
+    margin-bottom: 40px;
+  }
+}

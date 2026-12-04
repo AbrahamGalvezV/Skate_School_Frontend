@@ -7,3 +7,38 @@
 .nav-link, .navbar-brand {
     font-family: "Rye", serif;
 }
+
+@media (max-width: 1024px) {
+    .header .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .header .nav-link {
+        font-size: 0.9rem;
+        padding-left: 0.4rem;
+        padding-right: 0.4rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .header .navbar-collapse {
+        text-align: center;
+    }
+
+    .header .navbar-nav {
+        padding: 0.5rem 0;
+    }
+
+    .header .nav-link {
+        font-size: 1rem;
+        padding: 0.6rem 0;
+    }
+
+    .header .navbar-toggler {
+        border-color: var(--font-color);
+    }
+
+    .header .navbar-toggler:focus {
+        box-shadow: 0 0 0 2px var(--font-color);
+    }
+}

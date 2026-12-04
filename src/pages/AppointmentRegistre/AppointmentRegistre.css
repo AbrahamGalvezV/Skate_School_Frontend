@@ -20,3 +20,16 @@ select {
     background-color: transparent;
     padding: 5px 20px;
 }
+
+@media (max-width: 576px) {
+    .app-register.form-group {
+        width: 100%;
+        max-width: 20em;
+    }
+
+    .app-register select {
+        width: 100%;
+        max-width: 20em;
+        margin: 0.75em 0;
+    }
+}

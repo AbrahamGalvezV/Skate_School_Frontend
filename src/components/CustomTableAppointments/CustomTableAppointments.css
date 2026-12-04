@@ -33,3 +33,41 @@ td {
     color: white;
     margin-bottom: 0;
 }
+
+@media (max-width: 1024px) {
+    .table__wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table__wrapper table {
+        min-width: 640px;
+        margin-bottom: 0;
+    }
+
+    .table__wrapper .buttonClass {
+        margin: 3px;
+        padding: 4px 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    .table__wrapper {
+        font-size: 13px;
+    }
+
+    .table__wrapper table {
+        min-width: 560px;
+    }
+
+    .table__wrapper th,
+    .table__wrapper td {
+        padding: 0.4rem;
+    }
+
+    .table__btns {
+        margin: 16px 0;
+        gap: 20px;
+    }
+}

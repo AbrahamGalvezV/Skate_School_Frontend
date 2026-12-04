@@ -50,3 +50,43 @@ h1, .img {
 
 
 
+@media (max-width: 1024px) {
+  .main-text {
+    margin: 0 0 40px;
+  }
+
+  .services__text {
+    margin: 15px auto 40px;
+  }
+
+  .services-desc {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  h1, .img,
+  .main-text,
+  .services__text,
+  .services-desc {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .main-text {
+    margin: 0 0 30px;
+  }
+
+  .services__text {
+    margin: 10px auto 30px;
+  }
+
+  .services-text-names {
+    margin-bottom: 15px;
+  }
+
+  .services-desc {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+}

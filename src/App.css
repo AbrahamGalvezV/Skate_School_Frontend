@@ -1,5 +1,6 @@
 #root {
-  width: 800px;
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
@@ -32,4 +33,16 @@
  /* Se usa para seleccionar un color qde forma especifica que despues se pueda incluir en las EditPage */
 .colorrrr{
   color: rgb(0, 231, 219);
+}
+
+@media (max-width: 1024px) {
+  #root {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  #root {
+    padding: 1rem 0.5rem;
+  }
 }

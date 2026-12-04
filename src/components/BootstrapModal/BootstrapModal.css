@@ -33,3 +33,19 @@ select {
 
     outline: none;
 }
+
+@media (max-width: 576px) {
+  select {
+    width: 100%;
+    max-width: 20em;
+    margin: 0.75em 0;
+  }
+
+  .modal-dialog {
+    margin: 0.75rem;
+  }
+
+  .modal-footer {
+    justify-content: center;
+  }
+}
