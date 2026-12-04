@@ -4,6 +4,7 @@ import { getUserData } from "../../app/slices/userSlice";
 import { updateProfile } from "../../services/apiCalls";
 import { ButtonC } from "../../components/ButtonC/ButtonC";
 import "./EditPage.css";
+import { resolveBackground } from "../../utils/backgrounds";
 
 //----------------------------------------------------------------
 
@@ -98,7 +99,7 @@ export const EditPage = () => {
                 {images.map((img, index) => (
                   <img
                     key={index}
-                    src={`${img.background}`}
+                    src={resolveBackground(img.background)}
                     alt={`Background ${index}`}
                     className={`thumbnail ${
                       selectedImage === img ? "selected" : ""

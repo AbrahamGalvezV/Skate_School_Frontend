@@ -6,6 +6,7 @@ import { useSelector } from "react-redux";
 import React, { useEffect, useState } from "react";
 import { getUserData } from "./app/slices/userSlice";
 import { bringProfile } from "./services/apiCalls";
+import { resolveBackground } from "./utils/backgrounds";
 
 //------------------------------------------------------------------------------
 
@@ -38,7 +39,7 @@ function App() {
   // Fondo por defecto
   useEffect(() => {
     if (modifications.background) {
-      document.body.style.background = `#000000 url(${modifications.background}) no-repeat top center / cover `;
+      document.body.style.background = `#000000 url("${resolveBackground(modifications.background)}") no-repeat top center / cover `;
     }
   }, [modifications.background]);
 
